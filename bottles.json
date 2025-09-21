@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Pink Nike Bottle",
+    "price": 250,
+    "color": "Pink",
+    "capacity": "750ml",
+    "durability": "2 years",
+    "image": "https://via.placeholder.com/150/FFC0CB/000000?text=Pink+Nike+Bottle"
+  },
+  {
+    "id": 2,
+    "name": "Blue Adidas Bottle",
+    "price": 300,
+    "color": "Blue",
+    "capacity": "1L",
+    "durability": "3 years",
+    "image": "https://via.placeholder.com/150/0000FF/FFFFFF?text=Blue+Adidas+Bottle"
+  },
+  {
+    "id": 3,
+    "name": "Green Puma Bottle",
+    "price": 280,
+    "color": "Green",
+    "capacity": "600ml",
+    "durability": "1.5 years",
+    "image": "https://via.placeholder.com/150/008000/FFFFFF?text=Green+Puma+Bottle"
+  },
+  {
+    "id": 4,
+    "name": "Black Under Armour Bottle",
+    "price": 350,
+    "color": "Black",
+    "capacity": "800ml",
+    "durability": "4 years",
+    "image": "https://via.placeholder.com/150/000000/FFFFFF?text=Black+UA+Bottle"
+  },
+  {
+    "id": 5,
+    "name": "Red Reebok Bottle",
+    "price": 270,
+    "color": "Red",
+    "capacity": "700ml",
+    "durability": "2.5 years",
+    "image": "https://via.placeholder.com/150/FF0000/FFFFFF?text=Red+Reebok+Bottle"
+  }
+]
